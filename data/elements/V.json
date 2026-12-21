@@ -821,7 +821,9 @@
       "score": 4,
       "why": "AIで工数と成果の関係が変わり、人月前提の契約の妥当性が問い直されている"
     },
-    "includes": [],
+    "includes": [
+      "請負契約との使い分け"
+    ],
     "sources": [
       {
         "url": "https://www.ipa.go.jp/digital/model/agile20200331.html",
@@ -1919,6 +1921,127 @@
         "title": "Software Engineering: An Idea Whose Time Has Come and Gone?（Tom DeMarco, IEEE Software 2009）",
         "note": "自著の「測れないものは管理できない」を本人が撤回し、厳密な管理が効くのは価値の低いプロジェクトだけだと述べた論考",
         "strength": 3
+      }
+    ]
+  },
+  {
+    "id": "in-house-development",
+    "name": "内製化",
+    "name_en": "In-house Development",
+    "aka": [
+      "開発の内製化",
+      "内製開発"
+    ],
+    "aka_en": [
+      "Insourcing"
+    ],
+    "summary": "外部委託に頼らず、価値を届け続ける開発チームを自社の中に持つこと。",
+    "category": "V",
+    "subcategory": "V-3",
+    "affinity": {
+      "I": {
+        "score": 1,
+        "why": "個人の話ではない"
+      },
+      "II": {
+        "score": 4,
+        "why": "専任で安定したチームを自分たちで育てることが中心になる"
+      },
+      "III": {
+        "score": 3,
+        "why": "安定した価値の流れを自社で回せるようにする"
+      },
+      "IV": {
+        "score": 3,
+        "why": "事業の競争力の源泉を自社に置く判断"
+      },
+      "V": {
+        "score": 5,
+        "why": "作り手を社内に持つか外に頼むかという組織の調達と投資の判断"
+      }
+    },
+    "capabilities": [
+      "C1",
+      "C4"
+    ],
+    "flow": "B5",
+    "ai_impact": {
+      "type": "反転増",
+      "score": 4,
+      "why": "AIで作る手間が減るほど、何を作るかを判断できる人を社内に持つ価値が上がる"
+    },
+    "includes": [
+      "小さく始めて広げる"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ryuzee.com/contents/blog/14569",
+        "title": "基礎からわかる内製化 | Ryuzee.com",
+        "note": "専任・安定・自律・学習するチームは売っていないので自分たちで作る、という内製の意義と始め方",
+        "strength": 2
+      }
+    ]
+  },
+  {
+    "id": "development-productivity",
+    "name": "開発生産性",
+    "name_en": "Development Productivity",
+    "aka": [],
+    "aka_en": [
+      "Developer Productivity"
+    ],
+    "summary": "開発の生産性を、仕事量・期待付加価値・実現付加価値の段階に分けて議論すること。",
+    "category": "V",
+    "subcategory": "V-5",
+    "affinity": {
+      "I": {
+        "score": 2,
+        "why": "開発者体験として個人の状態にも及ぶ"
+      },
+      "II": {
+        "score": 3,
+        "why": "チームごとに意味のある生産性を定義し直す必要がある"
+      },
+      "III": {
+        "score": 4,
+        "why": "リードタイムやデプロイ頻度などのフロー指標を含む"
+      },
+      "IV": {
+        "score": 4,
+        "why": "上位の階層は事業への付加価値を問う"
+      },
+      "V": {
+        "score": 5,
+        "why": "組織として何を生産性と呼び、何を測るかの合意"
+      }
+    },
+    "capabilities": [
+      "C3",
+      "C1"
+    ],
+    "flow": "B4",
+    "ai_impact": {
+      "type": "反転増",
+      "score": 5,
+      "why": "AIで仕事量の生産性が跳ねるほど、付加価値の段階で測らないと判断を誤る"
+    },
+    "includes": [
+      "仕事量の生産性",
+      "期待付加価値の生産性",
+      "実現付加価値の生産性"
+    ],
+    "sources": [
+      {
+        "url": "https://qiita.com/hirokidaichi/items/53f0865398829bdebef1",
+        "title": "開発生産性について議論する前に知っておきたいこと #開発生産性 - Qiita",
+        "note": "広木大地による、開発生産性を3つの階層で捉える整理",
+        "strength": 3
+      },
+      {
+        "url": "https://www.ryuzee.com/contents/blog/14602",
+        "title": "【資料公開】開発組織の進化・スケーリングと「開発生産性」 | Ryuzee.com",
+        "note": "チームの段階ごとに開発生産性の意味と指標が変わり、一律に比較すべきでないという整理",
+        "strength": 2
       }
     ]
   }

@@ -2,16 +2,16 @@
 
 生成物です。`scripts/build_sources.py` が `data/elements.json` と `data/research_refs.json` から生成します。**手で編集しないでください。**
 
-- 要素数: **201件**
-- 要素の出典として参照しているURL: **197件**（延べ 255本）
+- 要素数: **204件**
+- 要素の出典として参照しているURL: **202件**（延べ 260本）
 - 設計に使った参照URL: **17件**
 
 ## 出典強度の見方
 
 | 強度 | 意味 | 本数 |
 |---|---|---|
-| 3（一次） | 一次ソース（原論文・原典・策定団体の公式ページ） | 160件 |
-| 2（準一次） | 権威ある二次ソース（策定者本人の記事、標準団体・研究機関の解説） | 36件 |
+| 3（一次） | 一次ソース（原論文・原典・策定団体の公式ページ） | 162件 |
+| 2（準一次） | 権威ある二次ソース（策定者本人の記事、標準団体・研究機関の解説） | 39件 |
 | 1（解説のみ） | 一般の解説記事のみ。次フェーズで一次ソースを探し直す対象 | 1件 |
 
 **強度1のまま残っているもの（要再調査）**
@@ -138,7 +138,7 @@
 | 分散チーム | [The Remote Playbook（GitLab Handbook）](https://about.gitlab.com/company/culture/all-remote/guide/) | 3 | 全社リモートの運用を体系的に公開している一次資料 |
 | 〃 | [Team Room（Agile Alliance Glossary）](https://www.agilealliance.org/glossary/team-room/) | 3 | 同席を前提としたチームルームの定義。分散チームではこの機能を別手段で置き換える必要がある |
 
-### III. 流れとものづくり（53要素）
+### III. 流れとものづくり（54要素）
 
 | 要素 | 出典 | 強度 | 概要 |
 |---|---|---|---|
@@ -217,6 +217,8 @@
 | スパイク | [Estimation（Agile Alliance Glossary）](https://www.agilealliance.org/glossary/estimation/) | 2 | 見積りの不確実性を減らすための調査作業としてスパイクが位置づけられる文脈 |
 | 不確実性のコーン | [Estimation（Agile Alliance Glossary）](https://www.agilealliance.org/glossary/estimation/)（再掲） | 2 | 見積りの不確実性が進行とともに縮小することを含む、見積りの位置づけの解説 |
 | リスクを織り込む計画 | [Tom DeMarco（The Atlantic Systems Guild）](https://systemsguild.eu/tom-demarco)（再掲） | 3 | 『熊とワルツを』でソフトウェアプロジェクトの代表的リスク（スケジュール欠陥・要求の膨張・離職・仕様の崩壊・性能未達）と管理法を示した著者本人の所属組織 |
+| リリースプランニング | [Agile Estimating and Planning - Mountain Goat Software](https://www.mountaingoatsoftware.com/books/agile-estimating-and-planning) | 3 | Mike Cohn の書籍。第IV部でリリースプランニングの基本を扱う |
+| 〃 | [リリースプランニングの10個のTips ｜ Ryuzee.com](https://www.ryuzee.com/contents/blog/3496) | 2 | プロダクトバックログを継続的に保守しながら出荷の見通しを立てる勘所 |
 
 ### IV. 価値と事業（38要素）
 
@@ -266,7 +268,7 @@
 | プロダクトバックログ | [Product Backlog（Agile Alliance Glossary）](https://www.agilealliance.org/glossary/backlog/) | 3 | プロダクトに必要な作業を優先順位づけて並べた一覧の定義 |
 | 〃 | [Backlog Refinement（Agile Alliance Glossary）](https://www.agilealliance.org/glossary/backlog-refinement/) | 3 | バックログ項目を継続的に分割・見直し・詳細化する活動の定義 |
 
-### V. 組織とガバナンス（34要素）
+### V. 組織とガバナンス（36要素）
 
 | 要素 | 出典 | 強度 | 概要 |
 |---|---|---|---|
@@ -309,6 +311,9 @@
 | ビジネスアジリティ | [Business Agility（Agile Alliance Glossary）](https://www.agilealliance.org/glossary/business-agility/) | 3 | 組織が市場の変化に素早く適応する能力としての定義 |
 | 〃 | [The Domains of Business Agility（Business Agility Institute）](https://businessagility.institute/domains/overview) | 3 | 5つのドメインと18のケイパビリティからなるモデルの公式入口 |
 | 計測の限界 | [Software Engineering: An Idea Whose Time Has Come and Gone?（Tom DeMarco, IEEE Software 2009）](https://www.computer.org/csdl/magazine/so/2009/04/mso2009040096/13rRUxYIN5T) | 3 | 自著の「測れないものは管理できない」を本人が撤回し、厳密な管理が効くのは価値の低いプロジェクトだけだと述べた論考 |
+| 内製化 | [基礎からわかる内製化 ｜ Ryuzee.com](https://www.ryuzee.com/contents/blog/14569) | 2 | 専任・安定・自律・学習するチームは売っていないので自分たちで作る、という内製の意義と始め方 |
+| 開発生産性 | [開発生産性について議論する前に知っておきたいこと #開発生産性 - Qiita](https://qiita.com/hirokidaichi/items/53f0865398829bdebef1) | 3 | 広木大地による、開発生産性を3つの階層で捉える整理 |
+| 〃 | [【資料公開】開発組織の進化・スケーリングと「開発生産性」 ｜ Ryuzee.com](https://www.ryuzee.com/contents/blog/14602) | 2 | チームの段階ごとに開発生産性の意味と指標が変わり、一律に比較すべきでないという整理 |
 
 ---
 

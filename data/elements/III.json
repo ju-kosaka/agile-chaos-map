@@ -127,7 +127,9 @@
       "スプリントゴール",
       "イテレーションプランニング",
       "スプリントへのコミットメント",
-      "予測（フォーキャスト）"
+      "予測（フォーキャスト）",
+      "スプリント0",
+      "リリーススプリント（ハードニングスプリント）"
     ],
     "sources": [
       {
@@ -3108,6 +3110,66 @@
         "title": "Tom DeMarco（The Atlantic Systems Guild）",
         "note": "『熊とワルツを』でソフトウェアプロジェクトの代表的リスク（スケジュール欠陥・要求の膨張・離職・仕様の崩壊・性能未達）と管理法を示した著者本人の所属組織",
         "strength": 3
+      }
+    ]
+  },
+  {
+    "id": "release-planning",
+    "name": "リリースプランニング",
+    "name_en": "Release Planning",
+    "aka": [
+      "リリース計画"
+    ],
+    "aka_en": [],
+    "summary": "ベロシティと優先順位から、いつ何を出せそうかを複数スプリント先まで見通す計画。",
+    "category": "III",
+    "subcategory": "III-5",
+    "affinity": {
+      "I": {
+        "score": 1,
+        "why": "個人の認知とは直接関係しない"
+      },
+      "II": {
+        "score": 2,
+        "why": "チームで見積りと見通しを共有する場になる"
+      },
+      "III": {
+        "score": 5,
+        "why": "分からないものを見積もり、出荷の約束に変える計画の型"
+      },
+      "IV": {
+        "score": 4,
+        "why": "何をどの順で出すかを価値と期日で決める"
+      },
+      "V": {
+        "score": 2,
+        "why": "予算や期日を管理層とすり合わせる材料になる"
+      }
+    },
+    "capabilities": [
+      "C1"
+    ],
+    "flow": "B2",
+    "ai_impact": {
+      "type": "反転増",
+      "score": 3,
+      "why": "作る速さが読みにくくなるほど、過去の実績で計画を見直し続ける規律が要る"
+    },
+    "includes": [
+      "リリースバーンダウン"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mountaingoatsoftware.com/books/agile-estimating-and-planning",
+        "title": "Agile Estimating and Planning - Mountain Goat Software",
+        "note": "Mike Cohn の書籍。第IV部でリリースプランニングの基本を扱う",
+        "strength": 3
+      },
+      {
+        "url": "https://www.ryuzee.com/contents/blog/3496",
+        "title": "リリースプランニングの10個のTips | Ryuzee.com",
+        "note": "プロダクトバックログを継続的に保守しながら出荷の見通しを立てる勘所",
+        "strength": 2
       }
     ]
   }
